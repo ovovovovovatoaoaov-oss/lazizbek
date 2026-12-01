@@ -1,0 +1,2 @@
+# lazizbek
+zo'r
